@@ -7,10 +7,14 @@
  <img src="https://count.getloli.com/get/@:xxxsjan" alt="visitor count" height="60" />
 
 
+![Vue](https://img.shields.io/badge/Vue-41B883?style=flat&logo=vuedotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) ![Tauri](https://img.shields.io/badge/Tauri-0F0F0F?style=flat&logo=tauri&logoColor=FFC131)  
+
 ### GitHub Status
 
 <p align="center">
-  <img height="160" src="https://github-stats-extended.vercel.app/api?username=xxxsjan&hide_title=true&hide_border=true&show_icons=true&include_all_commits=true&line_height=24&theme=transparent&locale=cn&rank_icon=github&bg_color=00000000&title_color=2B7A78&icon_color=3AAFA9&text_color=2C3531" alt="GitHub stats" />
+  <img height="160" src="https://github-stats-extended.vercel.app/api?username=xxxsjan&hide_title=true&hide_border=true&show_icons=true&include_all_commi
+       
+       ts=true&line_height=24&theme=transparent&locale=cn&rank_icon=github&bg_color=00000000&title_color=2B7A78&icon_color=3AAFA9&text_color=2C3531" alt="GitHub stats" />
   <img height="160" src="https://github-stats-extended.vercel.app/api/top-langs/?username=xxxsjan&hide_title=true&hide_border=true&layout=compact&theme=transparent&locale=cn&bg_color=00000000&title_color=2B7A78&text_color=2C3531" alt="Top languages" />
 </p>
 
@@ -39,3 +43,12 @@
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/xxxsjan/xxxsjan/output/github-contribution-grid-snake.svg">
 </picture>
 -->
+
+
+---
+### Projects
+
+[![web-tool](https://github-readme-stats.vercel.app/api/pin/?username=xxxsjan&repo=web-tool&bg_color=00000000&title_color=3AAFA9&text_color=243331&icon_color=3AAFA9&hide_border=true)](https://github.com/xxxsjan/web-tool)
+[![hyp-wallpaper-tool](https://github-readme-stats.vercel.app/api/pin/?username=xxxsjan&repo=hyp-wallpaper-tool&bg_color=00000000&title_color=3AAFA9&text_color=243331&icon_color=3AAFA9&hide_border=true)](https://github.com/xxxsjan/hyp-wallpaper-tool)
+[![ultra-extension](https://github-readme-stats.vercel.app/api/pin/?username=xxxsjan&repo=ultra-extension&bg_color=00000000&title_color=3AAFA9&text_color=243331&icon_color=3AAFA9&hide_border=true)](https://github.com/xxxsjan/ultra-extension)
+[![super-blog](https://github-readme-stats.vercel.app/api/pin/?username=xxxsjan&repo=super-blog&bg_color=00000000&title_color=3AAFA9&text_color=243331&icon_color=3AAFA9&hide_border=true)](https://github.com/xxxsjan/super-blog)
