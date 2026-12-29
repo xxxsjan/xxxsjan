@@ -12,9 +12,7 @@
 ### GitHub Status
 
 <p align="center">
-  <img height="160" src="https://github-stats-extended.vercel.app/api?username=xxxsjan&hide_title=true&hide_border=true&show_icons=true&include_all_commi
-       
-       ts=true&line_height=24&theme=transparent&locale=cn&rank_icon=github&bg_color=00000000&title_color=2B7A78&icon_color=3AAFA9&text_color=2C3531" alt="GitHub stats" />
+  <img height="160" src="https://github-stats-extended.vercel.app/api?username=xxxsjan&hide_title=true&hide_border=true&show_icons=true&include_all_commits=true&line_height=24&theme=transparent&locale=cn&rank_icon=github&bg_color=00000000&title_color=2B7A78&icon_color=3AAFA9&text_color=2C3531" alt="GitHub stats" />
   <img height="160" src="https://github-stats-extended.vercel.app/api/top-langs/?username=xxxsjan&hide_title=true&hide_border=true&layout=compact&theme=transparent&locale=cn&bg_color=00000000&title_color=2B7A78&text_color=2C3531" alt="Top languages" />
 </p>
 
