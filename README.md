@@ -46,7 +46,7 @@
 ---
 ### Projects
 
-[![web-tool](https://github-readme-stats.vercel.app/api/pin/?username=xxxsjan&repo=web-tool&bg_color=00000000&title_color=3AAFA9&text_color=243331&icon_color=3AAFA9&hide_border=true)](https://github.com/xxxsjan/web-tool)
-[![hyp-wallpaper-tool](https://github-readme-stats.vercel.app/api/pin/?username=xxxsjan&repo=hyp-wallpaper-tool&bg_color=00000000&title_color=3AAFA9&text_color=243331&icon_color=3AAFA9&hide_border=true)](https://github.com/xxxsjan/hyp-wallpaper-tool)
-[![ultra-extension](https://github-readme-stats.vercel.app/api/pin/?username=xxxsjan&repo=ultra-extension&bg_color=00000000&title_color=3AAFA9&text_color=243331&icon_color=3AAFA9&hide_border=true)](https://github.com/xxxsjan/ultra-extension)
-[![super-blog](https://github-readme-stats.vercel.app/api/pin/?username=xxxsjan&repo=super-blog&bg_color=00000000&title_color=3AAFA9&text_color=243331&icon_color=3AAFA9&hide_border=true)](https://github.com/xxxsjan/super-blog)
+[![web-tool](https://github-readme-stats-extended.vercel.app/api/pin/?username=xxxsjan&repo=web-tool&bg_color=00000000&title_color=3AAFA9&text_color=243331&icon_color=3AAFA9&hide_border=true)](https://github.com/xxxsjan/web-tool)
+[![hyp-wallpaper-tool](https://github-readme-stats-extended.vercel.app/api/pin/?username=xxxsjan&repo=hyp-wallpaper-tool&bg_color=00000000&title_color=3AAFA9&text_color=243331&icon_color=3AAFA9&hide_border=true)](https://github.com/xxxsjan/hyp-wallpaper-tool)
+[![ultra-extension](https://github-readme-stats-extended.vercel.app/api/pin/?username=xxxsjan&repo=ultra-extension&bg_color=00000000&title_color=3AAFA9&text_color=243331&icon_color=3AAFA9&hide_border=true)](https://github.com/xxxsjan/ultra-extension)
+[![super-blog](https://github-readme-stats-extended.vercel.app/api/pin/?username=xxxsjan&repo=super-blog&bg_color=00000000&title_color=3AAFA9&text_color=243331&icon_color=3AAFA9&hide_border=true)](https://github.com/xxxsjan/super-blog)
